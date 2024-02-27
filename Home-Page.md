@@ -14,4 +14,7 @@ The validateForm JavaScript method ensures that a form is correctly filled out b
 
 Bootstrap is a popular front-end framework for creating responsive, mobile-first websites. Bootstrap is used to decorate and structure the webpage. The link tags in the head section link to Bootstrap CSS files (css/bootstrap-4.4.1.css), which provide the base styles for elements such as the navbar, forms, buttons, and layout. These styles, thanks to Bootstrap's responsive design principles, offer a consistent and visually pleasing appearance across various screen sizes. Furthermore, the script tags at the end of the body section contain Bootstrap JavaScript files (js/jquery-3.4.1.min.js, js/popper.min.js, js/bootstrap-4.4.1.js), which improve the functionality of specific elements, such as the collapsible navbar (navbar-toggler) and form validation. Overall, Bootstrap simplifies the development process by providing a stable basis for the website's style and operation, allowing developers to focus on the content rather than the fine intricacies of style and layout.
 
+##Website link
+
+http://csweb01.csueastbay.edu/~pj4587/Project1/index.html
 
